@@ -1,0 +1,1 @@
+[Meeting notes from 10/27/2020 to 6/8/2021](https://gitlhttps://gitlab.in2p3.fr/openspyrit/spyrit/-/wikis/Towards%20release%201%20!ab.in2p3.fr/openspyrit/spyrit/-/wikis/Towards%20release%201%20!)
