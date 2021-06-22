@@ -2,4 +2,6 @@ Meeting notes
 
 [From 10/27/2020 to 6/8/2021](https://gitlab.in2p3.fr/openspyrit/spyrit/-/wikis/Towards%20release%201%20!)
 
-[6/22/21](2021_06_22)
+[6/22/21](2021_06_22)  
+
+[7/22/21](2021_07_06)
