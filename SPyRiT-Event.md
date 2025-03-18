@@ -5,5 +5,5 @@
 ## Agenda
 * Day 1: Workshop (invite 'big' name?)
 * Day 2 : Code training/hackathon
-> > * Prés spyrit (25 min max!) 
+    * Prés spyrit (25 min max!) 
     * puis éventuellement prés installation (5 min). 
