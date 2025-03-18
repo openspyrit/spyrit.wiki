@@ -12,4 +12,4 @@
 
 ## Think about it
 * Date/period? Choose after/before some conference? Which one?
-* Quelle est the conf pour le single-pixel imaging ?
+* What is *the* conference for single-pixel imaging ?
