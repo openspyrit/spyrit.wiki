@@ -1,9 +1,14 @@
-## todo
-* Draft a list of participantsListe de collègues ? 1er et 2e cercle 
-* Quelle est the conf pour le single-pixel imaging ?
+## Todo
+* Draft a list of participants
+* Organisation committee?
 
 ## Agenda
 * Day 1: Workshop (invite 'big' name?)
 * Day 2 : Code training/hackathon
-    * Prés spyrit (25 min max!) 
-    * puis éventuellement prés installation (5 min). 
+    * Introduction to SPyRiT (<25 min) 
+    * Installation guideline (<5 min). NB: can be skipped for those who already have it installed 
+    * 
+
+## Think about it
+* Date/period? Choose after/before some conference? Which one?
+* Quelle est the conf pour le single-pixel imaging ?
