@@ -15,3 +15,4 @@
 ## Think about it
 * Date/period? Choose after/before some conference? Which one?
 * What is *the* conference for single-pixel imaging?
+
